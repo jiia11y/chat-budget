@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "name": "내 채팅 앱",
+  "identifier": "my_chat",
+  "author": "me",
+  "github": "https://github.com/YOUR_ID/my-chat",
+  "homepage": "https://github.com/YOUR_ID/my-chat",
+  "description": "Lumiverse 위에 전체 화면으로 띄우는 개인용 캐릭터 채팅 화면",
+  "permissions": [
+    "app_manipulation",
+    "characters",
+    "chats",
+    "chat_mutation",
+    "generation",
+    "interceptor",
+    "generation_parameters"
+  ],
+  "entry_backend": "backend.js",
+  "entry_frontend": "frontend.js"
+}
